@@ -3,6 +3,23 @@
     <channel>
         <title>Whiskers</title>
         <item>
+            <title>0.4.5</title>
+            <pubDate>Sat, 28 Nov 2026 13:23:13 -0800</pubDate>
+            <link>https://github.com/siplay01/whiskers-releases</link>
+            <sparkle:version>0.4.5</sparkle:version>
+            <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Whiskers 0.4.5</h2><p>Clearer messages. When something goes wrong, macOS shows a short notification with what happened and what to do. The dot blinks an orange "!" for 8 seconds, then goes back to normal by itself. The last 20 messages are in the menu under Recent Messages. While the speech engine starts or restarts, the dot shows the working circle.<br><br>History keeps every entry. Before, after 2,000 dictations the oldest ones could drop out of the History file.<br><br>Transcribe File and meeting reports pick the language per speaker. Before, someone who only speaks English could come out in Russian.</p>
+]]></description>
+            <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers-0.4.5.zip" length="213223132" type="application/octet-stream" sparkle:edSignature="HENKFBcD06Pa/lBCwDAiURWEqmydpkD9YA6F/D4iW0hbhVrwTTJS//K+tyOuigvZrx5vV5We01/6Sfnux4YwDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.5-0.4.3.delta" sparkle:deltaFrom="0.4.3" length="238386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8MIFnUkPaxs1gzbKNZW0yVMyqPJBrgzstqfaFFwv56ChWu00QcpP1C46o5mGHdSNKr+Rao4jfSYM3aUvCfvyAQ=="/>
+                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.5-0.4.2.delta" sparkle:deltaFrom="0.4.2" length="2000978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7uWJ+991/YTYy18ZDTa8sbFOT8gO7Ifx7yiUbMv4L7j8Alq/pTIlXh+E3kZrmr1OUdaM+tNTTOBkiTvLMQWhDw=="/>
+                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.5-0.4.1.delta" sparkle:deltaFrom="0.4.1" length="2001050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6aeX4eXFOMl8nL70cUpMGnBS6RzE5SkatOadM2fLZKbbjIqQCNadL4bhYEh1HNSYXzli1ATFd5SDbN47R04/Dw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.4.3</title>
             <pubDate>Mon, 23 Nov 2026 17:06:16 -0800</pubDate>
             <link>https://github.com/siplay01/whiskers-releases</link>
@@ -34,23 +51,6 @@
                 <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.2-0.4.1.delta" sparkle:deltaFrom="0.4.1" length="180934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="btzEHtttxdGF2xFu0gS3PdHoZKlBxSBJQhv54qEJQyBb8xNqR529LQBffxLDmX1GAeqmnHYk8Z3ZRaKu9BLIDA=="/>
                 <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.2-0.4.0.delta" sparkle:deltaFrom="0.4.0" length="198634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RV7UAwuetGueeckN0PUWpss2HZCyr5etMbue9rG+a0WmQmIwsPjSJDlHJ8y8UiI4YTA8aSDhV6e9B41R0xWuDQ=="/>
                 <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.2-0.3.2.delta" sparkle:deltaFrom="0.3.2" length="8293954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UTzOkGalv+M/Zbj9yKfXjZ1Wl/peW1r8Yy4QIenqMv/Qe3B0dm7rE+7wC5lCwL6XymeMV+APrC1WTAQ1WhNYAg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.4.1</title>
-            <pubDate>Wed, 18 Nov 2026 07:51:20 -0800</pubDate>
-            <link>https://github.com/siplay01/whiskers-releases</link>
-            <sparkle:version>0.4.1</sparkle:version>
-            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>Whiskers 0.4.1</h2><p>Simpler dictation: the Record menu item is gone. Hold the key for one phrase, or double-tap it for hands-free Listening. Listening now waits 1.5 seconds of silence before it pastes, so a short pause to think no longer splits a sentence. You can still change the pause in Settings.</p>
-]]></description>
-            <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers-0.4.1.zip" length="212162676" type="application/octet-stream" sparkle:edSignature="XD2t5zzUBALap73sytcIGCPtfKSBeHH+6rZ3ER6QMNPPYso1hKoqL6a+1X32aeIIfVeMeOduInOL5TOLedtTDA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.1-0.4.0.delta" sparkle:deltaFrom="0.4.0" length="186358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TJDMuyx4cezBjorvatoGFO+rcqj0Qga17q9C+UWBxN/zOxHf2Q59PQMlLRlexYiCfSmBFt+99Z2AyAp2iyzwCw=="/>
-                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.1-0.3.2.delta" sparkle:deltaFrom="0.3.2" length="8289282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HG+QhSgMCWfnZFSOnKa8v7XD41q+HHXWw3BAs4YQLyQ77uSwwr5toXWaqWsTPq312jmUIWTkWLTxHxv3OWcGBw=="/>
-                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.1-0.3.1.delta" sparkle:deltaFrom="0.3.1" length="8381258" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="d7r1QcxqkEj8Cp/HAjk1W3JoeZMrq+wSyCqWOvwyfnE+JdeCFB4vpmwNqQsRYljmTv7o22FGPEvcyfIJNVVMBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
