@@ -3,6 +3,23 @@
     <channel>
         <title>Whiskers</title>
         <item>
+            <title>0.4.6</title>
+            <pubDate>Mon, 30 Nov 2026 12:08:47 -0800</pubDate>
+            <link>https://github.com/siplay01/whiskers-releases</link>
+            <sparkle:version>0.4.6</sparkle:version>
+            <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Whiskers 0.4.6</h2><p>Dictation keeps your words. With the Accurate model, Russian speech is no longer tidied up: "ну, типа", "вот как-то так", repeated words and the like stay as you said them. Before, a phrase like "они таким сломанным этим шли" came out as "они таким сломанным шли".</p>
+]]></description>
+            <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers-0.4.6.zip" length="213223781" type="application/octet-stream" sparkle:edSignature="YJzhMnujDKMZwpjpTVJL5s226Lw27XN/j6CFKk5MEy5e/TgqaX7sjbB2OTZBMYIi1OTxNe3muP/h2uCEEmAICg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.6-0.4.5.delta" sparkle:deltaFrom="0.4.5" length="120862" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Lx87qgD8+yepnhZY+66t6U9oDYRFl58nJOW9lvHdXhT8SuMqTRVj+Xohl7/w2zEboda34H9icHQV3bSKU0zqBQ=="/>
+                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.6-0.4.3.delta" sparkle:deltaFrom="0.4.3" length="239734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BLt5oj1c1wEzA1xXovL7DFq1OWfko3yPcKuwONKjSaXYd3yGVOtvLfjoVSFRpeqhfjFx+R/iNo19eW1KF/8QAw=="/>
+                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.6-0.4.2.delta" sparkle:deltaFrom="0.4.2" length="2001214" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UjZBl9yz8eDe1QgIRsOCTYSzXAzJFBI0ZVkMPO5JtCaf86jo2xv5/YALKYFAzT2D5bofpQCehq9ZG5DK9e/OCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.4.5</title>
             <pubDate>Sat, 28 Nov 2026 13:23:13 -0800</pubDate>
             <link>https://github.com/siplay01/whiskers-releases</link>
@@ -34,23 +51,6 @@
                 <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.3-0.4.2.delta" sparkle:deltaFrom="0.4.2" length="1989534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7t/ksaGLuQQm0Ko45+J3vCKOdvXayNoW0c0kO35vvoxhsVZ4WtIGnx9F0ujqEyYGl+HqhbVGpEd/dJBD2CZ6Aw=="/>
                 <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.3-0.4.1.delta" sparkle:deltaFrom="0.4.1" length="1988398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rbLoy7+f271b5yhaxwJOC84JARiUnC56nLTZH+NCi1XBJ7RYtX1473hzEQFqNcTvv/smgRdrxmeayywJq9ZsDA=="/>
                 <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.3-0.4.0.delta" sparkle:deltaFrom="0.4.0" length="1989158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MQ+fG4mVJIOIxKrilwQ9xo+j2A456wd2D3xWEyHdNmKGZcQKrQYC+5SUj6voq97zjx2E5LwksvlYeEpxqorfBg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.4.2</title>
-            <pubDate>Wed, 18 Nov 2026 08:16:26 -0800</pubDate>
-            <link>https://github.com/siplay01/whiskers-releases</link>
-            <sparkle:version>0.4.2</sparkle:version>
-            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>Whiskers 0.4.2</h2><p>Simpler menu: the More submenu is gone. Show or hide the floating dot in Settings > General. Open at login, update checks and Setup were already in Settings.</p>
-]]></description>
-            <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers-0.4.2.zip" length="212163078" type="application/octet-stream" sparkle:edSignature="iFrnAebvYQniiNeIygkXhQTedqArhfvPO9dLKrbXj5EhwO8UKns2PuGYo8xfHt0cHXAbO3hX0AYwSapu1hN8Dg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.2-0.4.1.delta" sparkle:deltaFrom="0.4.1" length="180934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="btzEHtttxdGF2xFu0gS3PdHoZKlBxSBJQhv54qEJQyBb8xNqR529LQBffxLDmX1GAeqmnHYk8Z3ZRaKu9BLIDA=="/>
-                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.2-0.4.0.delta" sparkle:deltaFrom="0.4.0" length="198634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RV7UAwuetGueeckN0PUWpss2HZCyr5etMbue9rG+a0WmQmIwsPjSJDlHJ8y8UiI4YTA8aSDhV6e9B41R0xWuDQ=="/>
-                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.2-0.3.2.delta" sparkle:deltaFrom="0.3.2" length="8293954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UTzOkGalv+M/Zbj9yKfXjZ1Wl/peW1r8Yy4QIenqMv/Qe3B0dm7rE+7wC5lCwL6XymeMV+APrC1WTAQ1WhNYAg=="/>
             </sparkle:deltas>
         </item>
     </channel>
