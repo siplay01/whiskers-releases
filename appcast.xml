@@ -3,6 +3,23 @@
     <channel>
         <title>Whiskers</title>
         <item>
+            <title>0.4.7</title>
+            <pubDate>Mon, 30 Nov 2026 18:13:47 -0800</pubDate>
+            <link>https://github.com/siplay01/whiskers-releases</link>
+            <sparkle:version>0.4.7</sparkle:version>
+            <sparkle:shortVersionString>0.4.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Whiskers 0.4.7</h2><p>Shorter paste messages: "Didn't paste into Safari. Press Cmd+V to paste it." The text always stays on the clipboard for that Cmd+V.<br><br>When a password field blocks pasting, the message names the app that has it, for example "a password field in Google Chrome blocks it". macOS blocks automatic pasting in every app while any app has a password field active, so the blocking app is often not the one you dictate into.<br><br>Dictating while a Finder folder or the Desktop is active no longer creates a text file there. Whiskers keeps the text on the clipboard and says it did not paste. Renaming a file in Finder still takes dictation.</p>
+]]></description>
+            <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers-0.4.7.zip" length="213224970" type="application/octet-stream" sparkle:edSignature="TJ3OPQ7lxEQuT7ybjoHAFrsXVRwQzAdkAhbWaba7P3hEyOs6AdxKhJQAbYAnz/XSZrmpahO1c+VNzhcXz0y/DQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.7-0.4.6.delta" sparkle:deltaFrom="0.4.6" length="179934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xmXT0790nIxnR5jt46cUz1qXPidEcrQPu1/L9xltjeIm9YtojT/iALtsGSevnA7ZTcs7SruAf4/Olx9gG0zrAw=="/>
+                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.7-0.4.5.delta" sparkle:deltaFrom="0.4.5" length="181922" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="t2t/Jex+6t417Vp07ph9LbxHE+mF3ht1agI7iL+JX7G2t/rnQmGOFL9eFpvajJ3gTSg0KZSZav4/5gT47YdwAA=="/>
+                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.7-0.4.3.delta" sparkle:deltaFrom="0.4.3" length="242698" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LyfUK17HBBNxvL4nY4En6/L+/DuTOsDaDHTAemxOoSLi8lK1lyiNZuANdRKZgipezivncVcbtAQD2O2ew/onCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.4.6</title>
             <pubDate>Mon, 30 Nov 2026 12:08:47 -0800</pubDate>
             <link>https://github.com/siplay01/whiskers-releases</link>
@@ -34,23 +51,6 @@
                 <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.5-0.4.3.delta" sparkle:deltaFrom="0.4.3" length="238386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8MIFnUkPaxs1gzbKNZW0yVMyqPJBrgzstqfaFFwv56ChWu00QcpP1C46o5mGHdSNKr+Rao4jfSYM3aUvCfvyAQ=="/>
                 <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.5-0.4.2.delta" sparkle:deltaFrom="0.4.2" length="2000978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7uWJ+991/YTYy18ZDTa8sbFOT8gO7Ifx7yiUbMv4L7j8Alq/pTIlXh+E3kZrmr1OUdaM+tNTTOBkiTvLMQWhDw=="/>
                 <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.5-0.4.1.delta" sparkle:deltaFrom="0.4.1" length="2001050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6aeX4eXFOMl8nL70cUpMGnBS6RzE5SkatOadM2fLZKbbjIqQCNadL4bhYEh1HNSYXzli1ATFd5SDbN47R04/Dw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.4.3</title>
-            <pubDate>Mon, 23 Nov 2026 17:06:16 -0800</pubDate>
-            <link>https://github.com/siplay01/whiskers-releases</link>
-            <sparkle:version>0.4.3</sparkle:version>
-            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>Whiskers 0.4.3</h2><p>New app icon: a microphone with whiskers.<br><br>Record a meeting: Start Meeting Recording before a call (Slack, Zoom, Meet). Whiskers records your mic and the Mac's sound as two tracks, and when you stop, writes a report with who spoke, labeled You and Other 1, Other 2. The first time, macOS asks for Screen & System Audio Recording permission.<br><br>More reliable dictation:<br>- A recording is no longer lost. If nothing was recognized or transcription failed, the recording stays in History with Re-transcribe.<br>- Plugging in or removing headphones while you hold the key no longer stops the recording.<br>- In a password field, Whiskers does not paste. It copies the text and tells you why.<br>- If the text did not land in a text field, Whiskers says so and leaves it on the clipboard.<br>- Clipboard managers no longer keep your dictations, and your previous clipboard comes back after 1.5 seconds, so slow apps paste the right text.<br>- History shows the original text next to the cleaned one.<br>- Speech models are pinned to a fixed version and checked after download.<br><br>The app's internal name changed, so macOS asks once more for Accessibility and Microphone access.</p>
-]]></description>
-            <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers-0.4.3.zip" length="213208218" type="application/octet-stream" sparkle:edSignature="9FiBcJzcHe2Nm3sMiuhnHHxbNbHMyUFZLsVgzd1gOU7MwurQTF/Di4GRRs1w5vIUEPQdeBhZvLBURhFs8K9tCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.3-0.4.2.delta" sparkle:deltaFrom="0.4.2" length="1989534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7t/ksaGLuQQm0Ko45+J3vCKOdvXayNoW0c0kO35vvoxhsVZ4WtIGnx9F0ujqEyYGl+HqhbVGpEd/dJBD2CZ6Aw=="/>
-                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.3-0.4.1.delta" sparkle:deltaFrom="0.4.1" length="1988398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rbLoy7+f271b5yhaxwJOC84JARiUnC56nLTZH+NCi1XBJ7RYtX1473hzEQFqNcTvv/smgRdrxmeayywJq9ZsDA=="/>
-                <enclosure url="https://github.com/siplay01/whiskers-releases/releases/download/updates/Whiskers0.4.3-0.4.0.delta" sparkle:deltaFrom="0.4.0" length="1989158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MQ+fG4mVJIOIxKrilwQ9xo+j2A456wd2D3xWEyHdNmKGZcQKrQYC+5SUj6voq97zjx2E5LwksvlYeEpxqorfBg=="/>
             </sparkle:deltas>
         </item>
     </channel>
